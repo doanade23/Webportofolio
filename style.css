@@ -16,25 +16,13 @@
     box-sizing: border-box;
 }
 
-/* 
-   BACKGROUND GLOBAL UNTUK SELURUH WEBSITE (STATIS, TANPA JS/JSON)
-   ========================================
-   
-   - Gambar background diterapkan di seluruh halaman untuk tampilan konsisten.
-   - Ganti 'hero-bg.jpg' dengan path gambar Anda (misalnya, 'images/my-hero-bg.jpg').
-   - Jika belum punya gambar, gunakan placeholder: url('https://via.placeholder.com/1920x1080').
-   - Efek parallax (fixed attachment) membuat gambar tetap saat scroll.
-   - Filter brightness(1.0) di light mode mencegah tampilan hilang.
-   
-   Tips: Pastikan gambar ada di folder yang benar. Tidak ada JS di sini—semua efek CSS-only.
-*/
 body {
     font-family: 'Poppins', sans-serif;
     background-color: var(--bg-dark);
     color: var(--text-dark);
     transition: var(--transition);
     scroll-behavior: smooth;
-    background-image: url('images/hero-bg.jpg'); /* GANTI PATH INI */
+    background-image: url('hero-bg.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -421,4 +409,5 @@ body {
 
 /* Responsive */
 @media (max-width: 768px) {
+
     .
